@@ -1,6 +1,6 @@
 
 # Music Curation and Analytics Portfolio
-<!-- Version 5.0 -->
+<!-- Version 6.0 -->
 
 
 Welcome to my homepage for my Music Curation and Analytics Portfolio. You can access Week 1 at the bottom of the page.
