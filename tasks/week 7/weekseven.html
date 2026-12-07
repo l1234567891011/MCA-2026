@@ -62,7 +62,7 @@ a:hover {
           enableDocument: true // default is true
       }
       // A MusicXML file
-      var file = 'I_NEED_YOU_Week7.mei';
+      var file = 'I_NEED_YOU_Week7_2.mei';
       // A MEI file
       //var file = 'https://www.verovio.org/editor/brahms.mei';
       const app = new Verovio.App(document.getElementById("app"), options);
@@ -77,7 +77,7 @@ a:hover {
   <script>
     // Get, parse, and show TEI data
     var CETEIcean = new CETEI()
-    CETEIcean.getHTML5('I_NEED_YOU_Week7.mei', function(data) {
+    CETEIcean.getHTML5('I_NEED_YOU_Week7_2.mei', function(data) {
       document.getElementById("TEI").appendChild(data)
     })
     // Get, parse and show MEI header data
@@ -87,7 +87,7 @@ a:hover {
         mei: "http://www.music-encoding.org/ns/mei"
       }
     })
-    CETEI4MEI.getHTML5('I_NEED_YOU_Week7.mei', function(data) {
+    CETEI4MEI.getHTML5('I_NEED_YOU_Week7_2.mei', function(data) {
       // get header
       var meiHead = data.querySelector('mei-meiHead')
       document.getElementById("MEImeta").appendChild(meiHead)
@@ -101,7 +101,7 @@ a:hover {
         scale: 50,
         adjustPageHeight: true
     })
-    fetch('I_NEED_YOU_Week7.mei').then(function( response ) {
+    fetch('I_NEED_YOU_Week7_2.mei').then(function( response ) {
         response.text().then(function( data ) {
           var svg = vrvToolkit.renderData(data, {})
           document.getElementById('MEI').innerHTML = svg
